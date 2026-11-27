@@ -586,10 +586,10 @@
                 &trans  &trans  &trans  &trans  &trans
                 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 
-                &trans  &trans  &trans       &trans       &trans  &trans  &trans
-                &trans  &md_h1  &md_h2       &md_h3       &trans  &trans  &trans
-                &trans  &trans  &md_ordered  &trans       &trans  &trans  &trans  &trans
-                &trans  &trans  &trans       &trans       &trans  &md_task  &trans
+                &trans  &trans  &trans       &trans       &trans  &trans  &bt BT_SEL 1
+                &trans  &md_h1  &md_h2       &md_h3       &trans  &trans  &bt BT_SEL 4
+                &trans  &trans  &md_ordered  &trans       &trans  &trans  &trans  &bt BT_SEL 2
+                &trans  &trans  &trans       &trans       &trans  &md_task  &bt BT_SEL 3
                 &trans  &trans  &trans       &trans       &trans
                 &trans  &trans  &trans       &trans       &trans  &trans  &trans  &trans
             >;
